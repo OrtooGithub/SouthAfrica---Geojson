@@ -1,0 +1,10 @@
+Map-ID: ZAP283092908_A03_P03
+
+(c) Michael Bauer Research GmbH, Nuremberg, Germany, 2023
+
+Data Source for Digital Boundaries:
+
+2023 Michael Bauer Research GmbH based on
+(c) Statistics South Africa
+
+All sources modified and enhanced by Michael Bauer Research GmbH, utilization only with authorization.

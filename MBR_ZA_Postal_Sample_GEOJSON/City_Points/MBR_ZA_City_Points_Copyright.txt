@@ -1,0 +1,10 @@
+Map-ID: ZAP283092908_A03_P03
+
+(c) Michael Bauer Research GmbH, Nuremberg, Germany, 2023
+
+Data Source for City Points:
+
+2023 Michael Bauer Research GmbH based on
+(c) www.simplemaps.com, CC BY 4.0
+
+All sources modified and enhanced by Michael Bauer Research GmbH, utilization only with authorization.
